@@ -1,0 +1,54 @@
+{
+  "placeholderImages": [
+    {
+      "id": "proj1_1",
+      "imageUrl": "https://images.unsplash.com/photo-1610913721979-b20ede600e63?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkYXNoYm9hcmQlMjBhbmFseXRpY3N8ZW58MHx8fHwxNzY1NDcyMDUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dashboard analytics"
+    },
+    {
+      "id": "proj1_2",
+      "imageUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx1c2VyJTIwcHJvZmlsZXxlbnwwfHx8fDE3NjU0OTMxMzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "user profile"
+    },
+    {
+      "id": "proj2_1",
+      "imageUrl": "https://images.unsplash.com/photo-1712002641088-9d76f9080889?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxBSSUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjU1NDEyMTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "AI interface"
+    },
+    {
+      "id": "proj2_2",
+      "imageUrl": "https://images.unsplash.com/photo-1725798451557-fc60db3eb6a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjaGF0Ym90JTIwY29udmVyc2F0aW9ufGVufDB8fHx8MTc2NTQ1NTE4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chatbot conversation"
+    },
+    {
+      "id": "proj3_1",
+      "imageUrl": "https://images.unsplash.com/photo-1759420163900-2d5354758e6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzcGlyaXR1YWwlMjB0ZXh0fGVufDB8fHx8MTc2NTU0MTIxNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spiritual text"
+    },
+    {
+      "id": "proj3_2",
+      "imageUrl": "https://images.unsplash.com/photo-1670105751017-99567a886016?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtZWRpdGF0aW9uJTIwdGltZXJ8ZW58MHx8fHwxNzY1NTQxMjE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "meditation timer"
+    },
+    {
+      "id": "proj4_1",
+      "imageUrl": "https://images.unsplash.com/photo-1605380706686-5d496ca18653?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnYWxheHklMjBtYXB8ZW58MHx8fHwxNzY1NTQxMjE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "galaxy map"
+    },
+    {
+      "id": "proj4_2",
+      "imageUrl": "https://images.unsplash.com/photo-1745733444573-98a313c79022?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0ZWxlc2NvcGUlMjBkYXRhfGVufDB8fHx8MTc2NTU0MTIxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "telescope data"
+    },
+    {
+      "id": "proj5_1",
+      "imageUrl": "https://images.unsplash.com/photo-1545165393-011d14b0dcf0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlLWNvbW1lcmNlJTIwcHJvZHVjdHxlbnwwfHx8fDE3NjU1NDEyMTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "e-commerce product"
+    },
+    {
+      "id": "proj5_2",
+      "imageUrl": "https://images.unsplash.com/photo-1576719218362-01af43ab192a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzaG9wcGluZyUyMGNhcnR8ZW58MHx8fHwxNzY1NDQzMjAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shopping cart"
+    }
+  ]
+}
